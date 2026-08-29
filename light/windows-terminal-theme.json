@@ -1,0 +1,15 @@
+{
+  "name": "One Light",
+  "tab": {
+    "background": "#F9F9F9FF",
+    "showCloseButton": "always",
+    "unfocusedBackground": null
+  },
+  "tabRow": {
+    "background": "#EAEAEBFF",
+    "unfocusedBackground": "#DBDBDCFF"
+  },
+  "window": {
+    "applicationTheme": "light"
+  }
+}

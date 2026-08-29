@@ -1,0 +1,15 @@
+{
+  "name": "One Dark",
+  "tab": {
+    "background": "#282C34FF",
+    "showCloseButton": "always",
+    "unfocusedBackground": null
+  },
+  "tabRow": {
+    "background": "#21252BFF",
+    "unfocusedBackground": "#1B1F25FF"
+  },
+  "window": {
+    "applicationTheme": "dark"
+  }
+}

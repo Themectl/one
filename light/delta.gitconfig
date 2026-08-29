@@ -1,0 +1,23 @@
+# Delta theme for themectl — one/light
+# Only theme-specific styling lives here; layout flags (side-by-side,
+# navigate, line-numbers, features) stay in the global [delta] block.
+[delta]
+    light = true
+    syntax-theme = OneHalfLight
+
+    minus-style                   = syntax "#f9d8d5"
+    minus-emph-style              = syntax "#f3b5af"
+    plus-style                    = syntax "#d7e9d7"
+    plus-emph-style               = syntax "#b2d6b2"
+
+    line-numbers-minus-style      = "#e45649"
+    line-numbers-plus-style       = "#50a14f"
+    line-numbers-zero-style       = "#a0a1a7"
+    line-numbers-left-style       = "#a0a1a7"
+    line-numbers-right-style      = "#a0a1a7"
+
+    file-style                    = "#383a42"
+    hunk-header-style             = file line-number syntax
+    hunk-header-decoration-style  = "#4078f2" box ul
+    hunk-header-line-number-style = "#4078f2"
+    commit-decoration-style       = bold box ul "#4078f2"
