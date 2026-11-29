@@ -6,6 +6,9 @@ appearance = "dark"
 [defaults.zed]
 source = "https://raw.githubusercontent.com/zed-industries/zed/v1.30.2/assets/themes/one/one.json"
 
+[defaults.yazi]
+source = "yazi-flavor.toml"
+
 [defaults.vscode]
 extensions = ["akamud.vscode-theme-onedark", "akamud.vscode-theme-onelight"]
 
