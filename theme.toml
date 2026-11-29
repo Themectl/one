@@ -17,6 +17,29 @@ zed = { theme = "One Dark", icon_theme = "Base Charmed Icons" }
 vscode = { theme = "Atom One Dark" }
 windows-terminal = { scheme_url = "https://raw.githubusercontent.com/mbadolato/iTerm2-Color-Schemes/refs/heads/master/windowsterminal/One%20Double%20Dark.json" }
 
+[variants.dark.palette]
+background = "#282c34"
+foreground = "#dbdfe5"
+accent = "#3fb1f5"
+cursor = "#f5e0dc"
+selection = "#585b70"
+black = "#3d4452"
+red = "#f16372"
+green = "#8cc570"
+yellow = "#ecbe70"
+blue = "#3fb1f5"
+magenta = "#d373e3"
+cyan = "#17b9c4"
+white = "#dbdfe5"
+bright_black = "#525d6f"
+bright_red = "#ff777b"
+bright_green = "#82d882"
+bright_yellow = "#f5c065"
+bright_blue = "#6dcaff"
+bright_magenta = "#ff7bf4"
+bright_cyan = "#00e5fb"
+bright_white = "#f7f9fc"
+
 [variants.light]
 appearance = "light"
 wallpaper_sources = ["general-light"]
@@ -25,3 +48,26 @@ helix = { theme = "onelight" }
 zed = { theme = "One Light", icon_theme = "Light Charmed Icons" }
 vscode = { theme = "Atom One Light" }
 windows-terminal = { scheme_url = "https://raw.githubusercontent.com/mbadolato/iTerm2-Color-Schemes/refs/heads/master/windowsterminal/Atom%20One%20Light.json" }
+
+[variants.light.palette]
+background = "#fafafa"
+foreground = "#383a42"
+accent = "#2f5af3"
+cursor = "#526fff"
+selection = "#d0dffc"
+black = "#000000"
+red = "#de3e35"
+green = "#3f953a"
+yellow = "#d2b67c"
+blue = "#2f5af3"
+magenta = "#950095"
+cyan = "#0184bc"
+white = "#bbbbbb"
+bright_black = "#000000"
+bright_red = "#de3e35"
+bright_green = "#3f953a"
+bright_yellow = "#d2b67c"
+bright_blue = "#2f5af3"
+bright_magenta = "#a00095"
+bright_cyan = "#0184bc"
+bright_white = "#ffffff"
