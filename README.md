@@ -3,7 +3,7 @@
 A [themectl](https://github.com/Nico-Mayer/themectl) theme family, One Dark and One Light.
 
 ```bash
-themectl install https://github.com/Themectl-Themes/one
+themectl install https://github.com/themectl/one
 ```
 
 ## Variants
