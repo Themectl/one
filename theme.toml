@@ -4,7 +4,7 @@
 appearance = "dark"
 
 [defaults.zed]
-extensions = ["github.com/jmesrje/zed-charmed-icons"]
+source = "https://raw.githubusercontent.com/zed-industries/zed/v1.30.2/assets/themes/one/one.json"
 
 [defaults.vscode]
 extensions = ["akamud.vscode-theme-onedark", "akamud.vscode-theme-onelight"]
@@ -13,7 +13,7 @@ extensions = ["akamud.vscode-theme-onedark", "akamud.vscode-theme-onelight"]
 wallpaper_sources = ["general-dark"]
 ghostty = { theme = "One Double Dark" }
 helix = { theme = "onedark" }
-zed = { theme = "One Dark", icon_theme = "Base Charmed Icons" }
+zed = { theme = "One Dark" }
 vscode = { theme = "Atom One Dark" }
 windows-terminal = { scheme_url = "https://raw.githubusercontent.com/mbadolato/iTerm2-Color-Schemes/refs/heads/master/windowsterminal/One%20Double%20Dark.json" }
 
@@ -45,7 +45,7 @@ appearance = "light"
 wallpaper_sources = ["general-light"]
 ghostty = { theme = "Atom One Light" }
 helix = { theme = "onelight" }
-zed = { theme = "One Light", icon_theme = "Light Charmed Icons" }
+zed = { theme = "One Light" }
 vscode = { theme = "Atom One Light" }
 windows-terminal = { scheme_url = "https://raw.githubusercontent.com/mbadolato/iTerm2-Color-Schemes/refs/heads/master/windowsterminal/Atom%20One%20Light.json" }
 
