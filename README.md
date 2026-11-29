@@ -17,7 +17,8 @@ themectl install https://github.com/themectl/one
 
 | integration | source |
 | --- | --- |
-| ghostty, helix, zed, vscode | theme name only |
+| ghostty, helix, vscode | theme name only |
+| zed | [zed-industries/zed](https://github.com/zed-industries/zed) built-in theme |
 | eza, yazi, rio | bundled |
 | windows-terminal | scheme from [iTerm2-Color-Schemes](https://github.com/mbadolato/iTerm2-Color-Schemes), tab and title bar colors bundled |
 
