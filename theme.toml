@@ -8,14 +8,10 @@ source = "https://raw.githubusercontent.com/zed-industries/zed/v1.30.2/assets/th
 [yazi]
 source = "yazi-flavor.toml"
 
-[vscode]
-extensions = ["akamud.vscode-theme-onedark", "akamud.vscode-theme-onelight"]
-
 [variants.dark]
 ghostty = { theme = "One Double Dark" }
 helix = { theme = "onedark" }
 zed = { theme = "One Dark" }
-vscode = { theme = "Atom One Dark" }
 windows-terminal = { scheme_url = "https://raw.githubusercontent.com/mbadolato/iTerm2-Color-Schemes/refs/heads/master/windowsterminal/One%20Double%20Dark.json" }
 
 [variants.dark.palette]
@@ -46,7 +42,6 @@ appearance = "light"
 ghostty = { theme = "Atom One Light" }
 helix = { theme = "onelight" }
 zed = { theme = "One Light" }
-vscode = { theme = "Atom One Light" }
 windows-terminal = { scheme_url = "https://raw.githubusercontent.com/mbadolato/iTerm2-Color-Schemes/refs/heads/master/windowsterminal/Atom%20One%20Light.json" }
 
 [variants.light.palette]
