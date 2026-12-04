@@ -10,8 +10,8 @@ themectl install https://github.com/themectl/one
 
 | variant | appearance |
 | --- | --- |
-| `one/dark` | dark |
-| `one/light` | light |
+| `one:dark` | dark |
+| `one:light` | light |
 
 ## Integrations
 

@@ -1,19 +1,17 @@
 #:schema https://raw.githubusercontent.com/Nico-Mayer/themectl/main/schemas/theme.schema.json
 
-[defaults]
 appearance = "dark"
 
-[defaults.zed]
+[zed]
 source = "https://raw.githubusercontent.com/zed-industries/zed/v1.30.2/assets/themes/one/one.json"
 
-[defaults.yazi]
+[yazi]
 source = "yazi-flavor.toml"
 
-[defaults.vscode]
+[vscode]
 extensions = ["akamud.vscode-theme-onedark", "akamud.vscode-theme-onelight"]
 
 [variants.dark]
-wallpaper_sources = ["general-dark"]
 ghostty = { theme = "One Double Dark" }
 helix = { theme = "onedark" }
 zed = { theme = "One Dark" }
@@ -45,7 +43,6 @@ bright_white = "#f7f9fc"
 
 [variants.light]
 appearance = "light"
-wallpaper_sources = ["general-light"]
 ghostty = { theme = "Atom One Light" }
 helix = { theme = "onelight" }
 zed = { theme = "One Light" }
