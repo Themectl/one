@@ -24,9 +24,8 @@ themectl install https://github.com/themectl/one
 
 ## Wallpapers
 
-- `wallpaper/dark/`: from the
+- `wallpaper/dark/astronaut.jpg`, `city.jpg`: from the
   [One Dark Pro](https://github.com/sc0ttman/omarchy-one-dark-pro-theme)
   Omarchy theme by sc0ttman.
-- `wallpaper/light/`: from the
-  [Slate Light](https://github.com/demian0311/omarchy-slate-light-theme)
-  Omarchy theme by demian0311, CC BY 4.0.
+- `wallhaven-*`: from [wallhaven](https://wallhaven.cc); the file name holds the ID, see
+  `https://wallhaven.cc/w/<id>`.
